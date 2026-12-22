@@ -1,0 +1,71 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Thrasher Video",
+          "summary": "Hear about and watch the latest videos from Thrasher Magazine.",
+          "description": "Browse the latest video uploads from Thrasher Magazine by voice, see video details and thumbnails on screen devices, and play supported videos directly on Echo Show, Echo Spot, and Fire TV devices.",
+          "examplePhrases": [
+            "Alexa, ask Skateboard Bible what's new",
+            "Alexa, ask Skateboard Bible what's playing on Thrasher",
+            "Alexa, ask Skateboard Bible to play the latest video"
+          ],
+          "keywords": [
+            "thrasher",
+            "skateboarding",
+            "skate",
+            "videos",
+            "magazine"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Launch the skill to hear the newest Thrasher Magazine video, say 'next' or 'previous' to browse, and say 'play' on a screen device to watch supported JW Player videos. YouTube-embedded posts fall back to a card link in the Alexa app.",
+      "category": "NEWS",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:YOUR_ACCOUNT_ID:function:thrasher-alexa-skill"
+        },
+        "interfaces": [
+          {
+            "type": "VIDEO_APP"
+          },
+          {
+            "type": "ALEXA_PRESENTATION_APL",
+            "supportedViewports": [
+              {
+                "mode": "HUB",
+                "shape": "ROUND",
+                "minWidth": 480,
+                "maxWidth": 480,
+                "minHeight": 480,
+                "maxHeight": 480
+              },
+              {
+                "mode": "HUB",
+                "shape": "RECTANGLE",
+                "minWidth": 960,
+                "maxWidth": 1280,
+                "minHeight": 480,
+                "maxHeight": 800
+              },
+              {
+                "mode": "TV",
+                "shape": "RECTANGLE",
+                "minWidth": 960,
+                "maxWidth": 1920,
+                "minHeight": 540,
+                "maxHeight": 1080
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}

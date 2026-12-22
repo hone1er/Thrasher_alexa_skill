@@ -1,0 +1,87 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "skateboard bible",
+      "intents": [
+        {
+          "name": "LatestVideoIntent",
+          "slots": [],
+          "samples": [
+            "what's new",
+            "what's new on thrasher",
+            "what's playing on thrasher",
+            "what is playing on thrasher",
+            "check what's on",
+            "check recent uploads",
+            "latest video",
+            "the latest video",
+            "what are the newest videos",
+            "recent videos",
+            "what's on thrasher magazine"
+          ]
+        },
+        {
+          "name": "PlayVideoIntent",
+          "slots": [],
+          "samples": [
+            "play",
+            "play it",
+            "play video",
+            "play this video",
+            "play the video",
+            "play the latest video",
+            "watch",
+            "watch it",
+            "watch this",
+            "watch this video",
+            "watch the video",
+            "watch the latest video",
+            "show me the video",
+            "show this video"
+          ]
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}
